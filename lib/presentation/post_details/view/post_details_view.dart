@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:post_app/app/di.dart';
 import 'package:post_app/domain/model/models.dart';
@@ -17,7 +16,7 @@ class PostDetailsView extends StatelessWidget {
     return BlocProvider(
       create: (context) => getIt<PostDetailsCubit>()..getPostDetails(postId),
       child: Scaffold(
-        appBar: AppBar(title: Text("Post #$postId")),
+        appBar: AppBar(title: Text("Post: $postId")),
         body: BlocBuilder<PostDetailsCubit, PostDetailsState>(
           builder: (context, state) {
             if (state is PostDetailsLoading) {
