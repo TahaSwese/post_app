@@ -1,9 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:post_app/core/exceptions/api_error.dart';
 import 'package:post_app/core/resources/type_def.dart';
-
 import '../../../../core/config/network/dio_service.dart';
-import '../../../../core/exceptions/app_exception.dart';
 import '../models/post_model.dart';
 
 abstract class PostRemoteDataSource {
@@ -40,7 +38,7 @@ class PostRemoteDataSourceImpl implements PostRemoteDataSource {
       final res = await dio.get<RepositoryMap>('$commentsPath/$postId');
       return PostModel.fromMap(res.data ?? const{});
      
-    } catch (e) {
+    } on DioException catch (e) {
       throw apiError(e);
     }
   }
