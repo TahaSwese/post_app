@@ -1,0 +1,82 @@
+{
+  "@@locale": "ar",
+  "appTitle": "تطبيق المنشورات",
+  "@appTitle": {
+    "description": "عنوان التطبيق"
+  },
+  "postsTitle": "قائمة المنشورات",
+  "@postsTitle": {
+    "description": "عنوان شاشة المنشورات"
+  },
+  "postDetailsTitle": "تفاصيل المنشور #{id}",
+  "@postDetailsTitle": {
+    "description": "عنوان شاشة تفاصيل المنشور",
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "refresh": "إعادة المحاولة",
+  "@refresh": {
+    "description": "زر التحديث أو إعادة المحاولة"
+  },
+  "loading": "جارٍ التحميل...",
+  "@loading": {
+    "description": "نص التحميل"
+  },
+  "noPostsFound": "لم يتم العثور على منشورات.",
+  "@noPostsFound": {
+    "description": "رسالة عدم وجود منشورات"
+  },
+  "postId": "معرّف المنشور: {id}",
+  "@postId": {
+    "description": "معرّف المنشور",
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "idNumber": "الرقم التعريفي: {id}",
+  "@idNumber": {
+    "description": "الرقم التعريفي",
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "noInternetConnection": "يرجى التحقق من اتصالك بالإنترنت.",
+  "@noInternetConnection": {
+    "description": "رسالة انقطاع الاتصال بالإنترنت"
+  },
+  "serverError": "حدث خطأ أثناء الاتصال بالخادم.",
+  "@serverError": {
+    "description": "رسالة خطأ الخادم"
+  },
+  "cacheError": "لا توجد بيانات محفوظة مؤقتاً.",
+  "@cacheError": {
+    "description": "رسالة خطأ الذاكرة المؤقتة"
+  },
+  "unknownError": "حدث خطأ غير متوقع.",
+  "@unknownError": {
+    "description": "رسالة خطأ عامة"
+  },
+  "errorServerGeneral": "حدث خطأ في الخادم. يرجى المحاولة لاحقاً.",
+  "@errorServerGeneral": {
+    "description": "رسالة خطأ الخادم العامة"
+  },
+  "errorNoInternet": "لا يوجد اتصال بالإنترنت.",
+  "@errorNoInternet": {
+    "description": "رسالة عدم الاتصال بالإنترنت"
+  },
+  "errorSlowConnection": "الاتصال بطيء جداً. حاول مرة أخرى.",
+  "@errorSlowConnection": {
+    "description": "رسالة بطء الاتصال"
+  },
+  "errorConnectFailed": "لم يتمكن من الاتصال بالخادم.",
+  "@errorConnectFailed": {
+    "description": "رسالة فشل الاتصال"
+  }
+}

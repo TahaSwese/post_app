@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appTitle": "Posts App",
+  "postsTitle": "Posts",
+  "postDetailsTitle": "Post Details #{id}",
+  "refresh": "Refresh",
+  "loading": "Loading...",
+  "noPostsFound": "No posts found.",
+  "postId": "Post ID: {id}",
+  "idNumber": "ID: {id}",
+  "cacheError": "No cached data found.",
+  "unknownError": "Something went wrong.",
+  "errorServerGeneral": "A server error occurred. Please try again later.",
+  "errorNoInternet": "No internet connection.",
+  "errorSlowConnection": "The connection is too slow. Please try again.",
+  "errorConnectFailed": "Could not connect to the server."
+}
